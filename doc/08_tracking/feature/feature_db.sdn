@@ -1,0 +1,9 @@
+features |id, group, device, component, title, description, status, priority, source_file, requirement, research, plan, architecture, design, system_spec, spec_doc, implementation, unit_tests, integration_tests, guide, external_system, external_id, external_url, last_synced_at, created_at, updated_at, valid|
+    "FR-AI-0001", "ai", "server", "registry", "Model registry with pinned local model serving", "Prepare a model registry that serves a pinned model version through the documented API. Acceptance: Serve a pinned local model through the documented API.", "open", "P1", "", "", "", "", "", "", "", "", "", "", "", "", "simply", "APP-AI", "https://github.com/ormastes/simply/blob/main/doc/plan/software_application_portfolio_plan.md", "", "2026-12-30", "2026-12-30", true
+    "FR-AI-0002", "ai", "server", "quota", "Tenant admission and per-tenant budgets", "Plan quota and tenant admission for offline inference. Acceptance: Enforce the budgets of two tenants on the serving API.", "open", "P1", "", "", "", "", "", "", "", "", "", "", "", "", "simply", "APP-AI", "https://github.com/ormastes/simply/blob/main/doc/plan/software_application_portfolio_plan.md", "", "2026-12-30", "2026-12-30", true
+    "FR-AI-0003", "ai", "server", "jobs", "Versioned evaluation and resumable jobs", "Prepare versioned evaluations and resumable batch jobs with model observability records. Acceptance: Replay an evaluation and get a comparable record for the same model and dataset versions.", "open", "P1", "", "", "", "", "", "", "", "", "", "", "", "", "simply", "APP-AI", "https://github.com/ormastes/simply/blob/main/doc/plan/software_application_portfolio_plan.md", "", "2026-12-30", "2026-12-30", true
+
+feature_intake |feature_id, intake_state, raw_status, recorded_at|
+    "FR-AI-0001", "proposed", "open", "2026-12-30"
+    "FR-AI-0002", "proposed", "open", "2026-12-30"
+    "FR-AI-0003", "proposed", "open", "2026-12-30"
